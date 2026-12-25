@@ -20,7 +20,7 @@
         "ext-json": "*",
         "barryvdh/laravel-debugbar": "^3.14",
         "barryvdh/laravel-ide-helper": "^3.6",
-        "codeception/codeception": "^5.0.8",
+        "codeception/codeception": "^5.0.8 || ^6.0",
         "codeception/module-asserts": "^3.0",
         "codeception/module-laravel": "^3.0 | *@dev",
         "fakerphp/faker": "^1.24",
